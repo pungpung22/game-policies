@@ -48,6 +48,7 @@ Published pages:
 - Love for Bad Man Japanese: <https://pungpung22.github.io/game-policies/05_loveforbadman/ja/>
 - Malanggom Guild (말랑곰 길드 키우기) Privacy, Terms, Rules, Support, Odds and Account Deletion (ko · en · ja): <https://pungpung22.github.io/game-policies/32_guildkiugi/>
 - Raccoon Patrol (라쿤 순찰대) Privacy, Terms, Support, Odds and Account Deletion (ko · en · ja): <https://pungpung22.github.io/game-policies/33_gunracoon/>
+- 주사위 원정대 Privacy, Terms, Support, Odds and Account Deletion (ko): <https://pungpung22.github.io/game-policies/34_autobattle/>
 
 Recommended structure for future games:
 
