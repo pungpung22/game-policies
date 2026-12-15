@@ -14,6 +14,7 @@ Each game has its own folder using the actual local project directory name.
 
 Published pages:
 
+- 고양이대장간 Privacy, Terms, Support and Account Deletion (ko) · <https://pungpung22.github.io/game-policies/StarGlass/>
 - Coral Magic Privacy Policy: <https://pungpung22.github.io/game-policies/27_axolotl_coral_magic/privacy/>
 - Crush Factory Privacy Policy: <https://pungpung22.github.io/game-policies/01_crushfactory/privacy/>
 - Crush Factory Terms of Service: <https://pungpung22.github.io/game-policies/01_crushfactory/terms/>
