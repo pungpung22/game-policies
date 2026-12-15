@@ -30,7 +30,7 @@ code{background:var(--panel-soft);padding:1px 5px;border-radius:4px}
     </nav>
     <article class="content">
 <h1>개인정보 처리방침</h1>
-<p class="effective">시행일: 2026년 11월 19일(첫 판) · 같은 날 고침: 설정의 광고 개인정보 선택 안내를 더함</p>
+<p class="effective">시행일: 2026년 12월 15일(첫 판 2026년 11월 19일) · 바뀐 점: 처리 위탁에 Unity Technologies(인앱 결제 모듈)를 더함, 말랑곰 멤버십·시즌 패스를 자동 결제가 아닌 상품으로 고침, Google 로그인 토큰에 들 수 있는 정보와 분석으로 보내는 정보를 보탬</p>
 <p><strong>PUNGPUNGSTUDI</strong>(이하 “개발자”)는 모바일 게임 <strong>말랑곰 길드 키우기</strong>(Android·iPhone <code>com.pungpungstudi.woopakiugi</code>, 이하 “게임”)에서 개인정보를 어떻게 처리하는지 아래와 같이 알려 드립니다.</p>
 <p class="notice"><strong>요약:</strong> 처음 켤 때 약관에 동의한 뒤 Google(Android)·Apple(iPhone) 또는 게스트로 시작합니다. 게임은 이름·이메일·전화번호를 직접 입력받지 않습니다. 진행 정보는 기기에 먼저 저장하고 게임 서버(GameStack)에 백업합니다. 랭킹·채팅·친구·연합·결투장 같은 다른 이용자와 함께하는 기능은 Google·Apple 계정을 연결한 경우에만 참여합니다. 광고는 이용자가 직접 고르는 보상형 광고(Google AdMob)뿐이고 맞춤 광고는 쓰지 않습니다. 분석·오류 진단(Firebase)은 처음 켤 때 [선택] 동의한 만 14세 이상만 보냅니다. 결제는 Google Play와 App Store가 처리합니다. 설정 &gt; 계정 관리 &gt; <strong>계정 삭제</strong>에서 언제든 계정을 지울 수 있습니다.</p>
 <h2>1. 처리하는 정보와 목적</h2>
@@ -49,21 +49,22 @@ code{background:var(--panel-soft);padding:1px 5px;border-radius:4px}
 <h3>계정 연결(선택)</h3>
 <ul>
 <li>Android는 Google, iPhone은 Apple 계정으로 시작하거나 게스트 계정에 연결할 수 있습니다. 앱은 로그인 확인에 필요한 토큰을 게임 서버로 보내고, Apple 로그인은 계정 삭제 때 연결을 끊기 위한 일회용 인증 코드도 보냅니다.</li>
-<li>앱은 이름이나 이메일을 직접 입력받지 않습니다. 다만 Google 로그인 토큰에는 Google 계정 이메일 주소가 들어 있을 수 있으며, 서버가 연결 계정을 확인하기 위해 보관할 수 있습니다. Apple 로그인은 이름·이메일을 요청하지 않습니다.</li>
+<li>앱은 이름이나 이메일을 직접 입력받지 않습니다. 다만 Google 로그인 토큰에는 Google 계정 이메일 주소·이름·프로필 사진 주소가 들어 있을 수 있으며, 서버가 연결 계정을 확인하기 위해 보관할 수 있습니다. Apple 로그인은 이름·이메일을 요청하지 않습니다.</li>
 </ul>
 <h3>게임 진행과 클라우드 저장</h3>
 <ul>
 <li>길드·곰인형·장비·펫·건물·임무·모험 기록, 골드 같은 게임 재화, 게임 설정 등 저장 데이터 전체</li>
 <li>목적: 기기에 먼저 저장한 뒤 서버에 백업해 앱을 다시 깔거나 기기를 바꿀 때 진행을 지키고, 부정 이용을 막기 위해</li>
 </ul>
-<h3>서버 재화, 구매, 구독, 쿠폰, 우편</h3>
+<h3>서버 재화, 구매, 쿠폰, 우편</h3>
 <ul>
 <li>보석(유료·무료)의 잔액과 지급·사용 기록, 뽑기·광고 보상 영수증과 지급 기록</li>
 <li>구매 검증 정보: 스토어 이름, 상품 ID, 거래 ID 또는 구매 토큰, 구매·환불 상태, 지급 기록</li>
-<li>자동 갱신 구독(말랑곰 멤버십·말랑곰 시즌 패스): 구독 상품, 시작·갱신·끝 시각, 결제 상태(정상·유예·보류·해지·환불), 날마다 받은 우편과 시즌 패스 보상을 받은 기록</li>
+<li>인앱 결제 처리 모듈(Unity IAP)이 결제 과정에서 Unity Technologies로 보내는 정보: 구매 기록(상품 ID·가격·통화·거래 ID·결제 결과), 결제 영수증, 기기 정보(기기 모델·운영체제 버전·언어 설정, iPhone은 앱 공급자 식별자(IDFV))와 앱 버전·설치 시각</li>
+<li>말랑곰 멤버십(30일 이용권)·말랑곰 시즌 패스(달마다 사는 패스, 둘 다 자동 결제 아님): 산 상품, 시작·끝 시각, 환불 상태, 날마다 받은 우편과 시즌 패스 진행·보상을 받은 기록</li>
 <li>쿠폰(Android 앱): 입력한 쿠폰 코드, 사용 시각, 하루 틀린 입력 횟수</li>
 <li>우편 수령 기록</li>
-<li>목적: 결제 확인, 상품·혜택 지급, 중복 지급 막기, 구매 복구, 구독 상태 확인, 환불 처리, 부정 입력 막기. 카드 번호 같은 결제 수단 정보는 Google·Apple이 처리하며 게임은 받지 않습니다.</li>
+<li>목적: 결제 확인, 상품·혜택 지급, 중복 지급 막기, 구매 복구, 이용 기간 확인, 환불 처리, 부정 입력 막기. 카드 번호 같은 결제 수단 정보는 Google·Apple이 처리하며 게임은 받지 않습니다.</li>
 </ul>
 <h3>랭킹·결투장·연합·월드 보스 대토벌(계정을 연결한 경우)</h3>
 <ul>
@@ -99,7 +100,7 @@ code{background:var(--panel-soft);padding:1px 5px;border-radius:4px}
 <h3>분석·오류 진단(선택, 만 14세 이상)</h3>
 <ul>
 <li>처음 켤 때 약관 동의 창이나 설정에서 [선택] 분석·오류 진단에 동의한 경우에만 보냅니다. 기본은 꺼져 있습니다.</li>
-<li>기기 종류·운영체제·앱 버전, 앱 인스턴스 식별자, IP 주소로 추정한 대략적인 지역, 게임 진행 이벤트와 오류 기록, 플레이어 ID. 이름·연락처는 보내지 않습니다.</li>
+<li>기기 종류·운영체제·앱 버전, 앱 인스턴스 식별자, IP 주소로 추정한 대략적인 지역, 게임 진행 이벤트, 구매·광고 결과(상품 ID·값·통화), 오류 기록, 플레이어 ID. 이름·연락처는 보내지 않습니다.</li>
 <li>목적: 게임 개선, 오류 찾기, 진행이 막히는 곳 찾기</li>
 </ul>
 <h3>문의 메일(선택)</h3>
@@ -123,17 +124,18 @@ code{background:var(--panel-soft);padding:1px 5px;border-radius:4px}
 <li><strong>Cloud Messaging(알림, 선택):</strong> 1항 '알림'에서 게임 알림을 켠 경우 알림 토큰을 만들고 게임 서버에 등록합니다.</li>
 </ul>
 <h2>4. 인앱 구매</h2>
-<p>보석, 묶음 상품, 월정액, 성장 패스, 코스튬, 광고 제거·2배속, 자동 갱신 구독(말랑곰 멤버십·말랑곰 시즌 패스) 결제는 Google Play 또는 Apple App Store가 처리하며, 결제·세금·환불에는 각 스토어의 정책이 적용됩니다. 개발자는 결제를 검증하고 상품을 지급하기 위해 1항의 구매 정보를 처리합니다.</p>
+<p>보석, 묶음 상품, 월정액, 성장 패스, 코스튬, 광고 제거·2배속, 말랑곰 멤버십(30일 이용권)·말랑곰 시즌 패스(달마다 사는 패스, 둘 다 자동 결제 아님) 결제는 Google Play 또는 Apple App Store가 처리하며, 결제·세금·환불에는 각 스토어의 정책이 적용됩니다. 개발자는 결제를 검증하고 상품을 지급하기 위해 1항의 구매 정보를 처리합니다.</p>
 <h2>5. 보관 기간과 삭제</h2>
-<div class="tbl wrap"><table><thead><tr><th>항목</th><th>기간</th></tr></thead><tbody><tr><td>계정·로그인 연결·세션·진행 백업·랭킹·서버 재화·공개 프로필·친구·차단 목록·연합 기록</td><td>계정을 지울 때까지, 지우면 지체 없이 삭제</td></tr><tr><td>받은 친구 신청</td><td>7일 뒤 사라짐</td></tr><tr><td>커뮤니티 기록</td><td>실시간 채팅 증거 14일, 1:1·연합 메시지 보낸 날부터 180일, 처리한 신고는 처리 뒤 365일(처리 전 신고는 처리할 때까지)</td></tr><tr><td>실시간 대전 입력 기록·판정 값</td><td>결과가 확정된 날부터 30일(점수·순위는 계정을 지울 때까지)</td></tr><tr><td>알림 토큰·광고성 알림 동의 기록</td><td>알림을 끄거나 토큰이 바뀌면 해제, 계정을 지우면 삭제</td></tr><tr><td>결제·구독·청약철회 기록</td><td>5년(전자상거래 등에서의 소비자보호에 관한 법률)</td></tr><tr><td>문의·분쟁 처리 기록</td><td>3년(같은 법). 문의 메일 원문은 받은 날부터 1년(첨부 이미지 90일) 뒤 자동 삭제되며, 결제·환불 분쟁은 처리 결과를 따로 남깁니다</td></tr><tr><td>운영 감사 기록(작업·담당자·시각)</td><td>1년</td></tr><tr><td>계정 삭제 처리 참조 / 비식별 처리 결과</td><td>90일 / 1년</td></tr><tr><td>서버 복구용 사본</td><td>만든 날부터 30일. 삭제된 계정이 든 사본도 30일 안에 파기</td></tr><tr><td>접속 기록</td><td>서버 호스팅의 로그 보관 정책(현재 7일)</td></tr><tr><td>분석·오류 진단(선택, Firebase)</td><td>이벤트 2개월, 사용자 단위 14개월</td></tr></tbody></table></div>
-<p>설정 &gt; 계정 관리 &gt; <strong>계정 삭제</strong>를 하면(두 번 확인) 게임 서버에 계정과 계정이 가진 데이터의 삭제를 요청하고, 서버가 성공한 뒤에만 기기의 저장 데이터·로그인 정보·동의 기록을 지웁니다. 계정을 지워도 스토어 구독은 멈추지 않으니 먼저 Google Play·App Store에서 해지해 주세요. 앱을 쓸 수 없으면 <a href="/game-policies/32_guildkiugi/account-deletion/">계정 삭제 안내</a>의 메일 요청 방법을 쓰세요. 탈퇴한 계정의 구매를 다시 지급하지 않도록, 법이 정한 최소 거래 기록과 개인 내용을 지운 감사 기록이 남을 수 있습니다. Google·Apple·Firebase가 처리한 정보는 각 사업자의 정책에 따라 보관됩니다.</p>
+<div class="tbl wrap"><table><thead><tr><th>항목</th><th>기간</th></tr></thead><tbody><tr><td>계정·로그인 연결·세션·진행 백업·랭킹·서버 재화·공개 프로필·친구·차단 목록·연합 기록</td><td>계정을 지울 때까지, 지우면 지체 없이 삭제</td></tr><tr><td>받은 친구 신청</td><td>7일 뒤 사라짐</td></tr><tr><td>커뮤니티 기록</td><td>실시간 채팅 증거 14일, 1:1·연합 메시지 보낸 날부터 180일, 처리한 신고는 처리 뒤 365일(처리 전 신고는 처리할 때까지)</td></tr><tr><td>실시간 대전 입력 기록·판정 값</td><td>결과가 확정된 날부터 30일(점수·순위는 계정을 지울 때까지)</td></tr><tr><td>알림 토큰·광고성 알림 동의 기록</td><td>알림을 끄거나 토큰이 바뀌면 해제, 계정을 지우면 삭제</td></tr><tr><td>결제·청약철회 기록</td><td>5년(전자상거래 등에서의 소비자보호에 관한 법률)</td></tr><tr><td>문의·분쟁 처리 기록</td><td>3년(같은 법). 문의 메일 원문은 받은 날부터 1년(첨부 이미지 90일) 뒤 자동 삭제되며, 결제·환불 분쟁은 처리 결과를 따로 남깁니다</td></tr><tr><td>운영 감사 기록(작업·담당자·시각)</td><td>1년</td></tr><tr><td>계정 삭제 처리 참조 / 비식별 처리 결과</td><td>90일 / 1년</td></tr><tr><td>서버 복구용 사본</td><td>만든 날부터 30일. 삭제된 계정이 든 사본도 30일 안에 파기</td></tr><tr><td>접속 기록</td><td>서버 호스팅의 로그 보관 정책(현재 7일)</td></tr><tr><td>분석·오류 진단(선택, Firebase)</td><td>이벤트 2개월, 사용자 단위 14개월</td></tr></tbody></table></div>
+<p>설정 &gt; 계정 관리 &gt; <strong>계정 삭제</strong>를 하면(두 번 확인) 게임 서버에 계정과 계정이 가진 데이터의 삭제를 요청하고, 서버가 성공한 뒤에만 기기의 저장 데이터·로그인 정보·동의 기록을 지웁니다. 말랑곰 멤버십·시즌 패스는 자동 결제가 아니어서 스토어에서 따로 해지할 것이 없습니다. 앱을 쓸 수 없으면 <a href="/game-policies/32_guildkiugi/account-deletion/">계정 삭제 안내</a>의 메일 요청 방법을 쓰세요. 탈퇴한 계정의 구매를 다시 지급하지 않도록, 법이 정한 최소 거래 기록과 개인 내용을 지운 감사 기록이 남을 수 있습니다. Google·Apple·Firebase·Unity Technologies가 처리한 정보는 각 사업자의 정책에 따라 보관됩니다.</p>
 <p>보관 기간이 끝났거나 삭제를 요청한 정보는 지체 없이 파기합니다. 전자적 파일은 복구할 수 없는 방법으로 지우며, 개인정보를 종이로 출력해 보관하지 않습니다.</p>
 <h2>6. 처리 위탁과 국외 이전</h2>
 <p>게임 운영을 위해 다음 서비스가 정보를 처리하며, 서버가 대한민국 밖에 있어 정보가 국외로 전송됩니다. 전송은 앱을 쓰는 동안(문의 메일은 메일을 보낼 때) 네트워크로 이루어집니다.</p>
 <ul>
-<li><strong>Railway Corporation</strong>(미국 · 연락: <a href="https://railway.com/legal/privacy" rel="noopener">Railway 개인정보처리방침</a>): 개발자가 운영하는 게임 서버(GameStack)의 호스팅과 데이터베이스. 계정, 클라우드 저장, 서버 재화, 랭킹, 채팅·친구·1:1 대화·연합, 공개 프로필, 신고, 실시간 대전 기록, 알림 등록과 광고성 알림 동의 기록, 구매·구독·쿠폰 기록을 보관합니다. 보관: 계정을 지울 때까지(5항의 법정 기록은 그 기간).</li>
+<li><strong>Railway Corporation</strong>(미국 · 연락: <a href="https://railway.com/legal/privacy" rel="noopener">Railway 개인정보처리방침</a>): 개발자가 운영하는 게임 서버(GameStack)의 호스팅과 데이터베이스. 계정, 클라우드 저장, 서버 재화, 랭킹, 채팅·친구·1:1 대화·연합, 공개 프로필, 신고, 실시간 대전 기록, 알림 등록과 광고성 알림 동의 기록, 구매·쿠폰 기록을 보관합니다. 보관: 계정을 지울 때까지(5항의 법정 기록은 그 기간).</li>
 <li><strong>Google LLC</strong>(미국 등 · <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a>): AdMob(보상형 광고), Firebase(Analytics·Remote Config·Cloud Messaging), Google Play 결제, Google 로그인, Play Integrity.</li>
 <li><strong>Apple Inc.</strong>(미국 등 · <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple 개인정보처리방침</a>): App Store 결제, Apple로 로그인, Apple Push Notification service, App Attest.</li>
+<li><strong>Unity Technologies</strong>(Unity Software Inc. · 미국 · 연락: <a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity 개인정보처리방침</a>): 게임이 인앱 결제에 쓰는 결제 처리 모듈(Unity IAP)의 제공사. 1항의 구매 기록·결제 영수증·기기 정보를 결제 과정에서 받아 결제 기능의 진단·분석에 씁니다. 보관: Unity의 정책에 따름.</li>
 <li><strong>RevBell</strong>(개발자 Jaemin Song · 연락: <a href="https://reviewbell.byjm.dev/privacy" rel="noopener">RevBell 개인정보처리방침</a>): 문의처 pungpungstudi@hello-support.com으로 온 메일을 받아 보관하고 개발자가 읽고 답장할 수 있게 합니다. 1항의 문의 메일 정보를 처리합니다. 보관: 받은 날부터 1년(첨부 이미지 90일).</li>
 <li><strong>Cloudflare, Inc.</strong>(미국 등 Cloudflare 데이터센터 · 연락: <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare 개인정보처리방침</a>): RevBell이 쓰는 메일 수신·발송과 저장 서비스. 문의 메일 정보를 메일을 보낼 때 받아 RevBell의 보관 기간 동안 저장합니다.</li>
 </ul>
