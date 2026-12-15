@@ -50,6 +50,7 @@ Published pages:
 - Malanggom Guild (말랑곰 길드 키우기) Privacy, Terms, Rules, Support, Odds and Account Deletion (ko · en · ja): <https://pungpung22.github.io/game-policies/32_guildkiugi/>
 - Raccoon Patrol (라쿤 순찰대) Privacy, Terms, Support, Odds and Account Deletion (ko · en · ja): <https://pungpung22.github.io/game-policies/33_gunracoon/>
 - 주사위 원정대 Privacy, Terms, Support, Odds and Account Deletion (ko): <https://pungpung22.github.io/game-policies/34_autobattle/>
+- 토끼 비행단: 미사일 합성 RPG · 개인정보처리방침, 이용약관, 운영정책, 고객지원, 확률, 계정 삭제 (ko) <https://pungpung22.github.io/game-policies/41_cathero/>
 
 Recommended structure for future games:
 
